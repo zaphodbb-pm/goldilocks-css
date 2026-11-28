@@ -63,7 +63,7 @@
     /* Grid Key Variables */
     --gutter: calc(3 * var(--base-rem));                    /** grid column gutter **/
     --grid-min-px-width: 100px;                             /** minimum absolute column width in a grid layout **/
-    --grid-min-width: calc(5 * var(--base-font-size));      /** minimum relative column width in a grid layout **/
+    --grid-min-width: calc(5 * var(--base-rem));      /** minimum relative column width in a grid layout **/
 
 
     /* basic spacing values */

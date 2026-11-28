@@ -245,7 +245,7 @@
     --size-1: calc(var(--size-2) * var(--size-factor));
     --gutter: calc(3 * var(--base-rem));
     --grid-min-px-width: 100px;
-    --grid-min-width: calc(5 * var(--base-font-size));
+    --grid-min-width: calc(5 * var(--base-rem));
     --space-element: var(--base-rem);
     --space-block: calc(2 * var(--base-rem));
     --space-collection: calc(4 * var(--base-rem));

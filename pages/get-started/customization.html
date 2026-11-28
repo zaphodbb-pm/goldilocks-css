@@ -112,7 +112,7 @@ nav: Customization
     /* Grid Key Variables */
     --gutter: calc(3 * var(--base-rem));                    /** grid column gutter **/
     --grid-min-px-width: 100px;                             /** minimum absolute column width in a grid layout **/
-    --grid-min-width: calc(5 * var(--base-font-size));      /** minimum relative column width in a grid layout **/
+    --grid-min-width: calc(5 * var(--base-rem));            /** minimum relative column width in a grid layout **/
 
 
     /* basic spacing values */
@@ -344,8 +344,10 @@ nav: Customization
     --err-700: oklch(35.0% 0.200 var(--err-h));
     --err-800: oklch(25.5% 0.158 var(--err-h));
 
-
-    /*** shadows - whisper of secondary ***/
+    /*** additional greys
+        These are set in the file c-initial-theme-dark.css to be able to use the light-dark function
+        to select the colour variant for each colour variant.
+    ***/
 
     /*** backgrounds - whisper of secondary ***/
     --bg-page: oklch(98.8% 0.002 var(--s-h));
@@ -434,9 +436,6 @@ nav: Customization
     --danger-text-invert: var(--err-50);
     --danger-text-invert-dark: var(--err-50);
 
-    /*** additional greys ***/
-
-
     /*** Common shadow treatment for containers, components and elements ***/
     /*** see https://www.joshwcomeau.com/css/designing-shadows/ ***/
 
@@ -517,6 +516,7 @@ nav: Customization
         --border-main-light: light-dark(var(--g-100), var(--g-300));
         --border-main-darker: light-dark(var(--g-400), var(--g-500));
 
+        /*** shadows - whisper of secondary ***/
         --sh-sm: 0 1px 2px light-dark(oklch(40.8% 0.210 var(--s-h) / 0.08), oklch(0% 0 0 / .30)), 0 2px 4px light-dark(oklch(40.8% 0.210 var(--s-h) / 0.05), oklch(0% 0 0 / .20)), inset 0 1px 0 light-dark(oklch(100% 0 0 / 0.55), oklch(100% 0 0 / .06));
         --sh-md: 0 2px 3px light-dark(oklch(40.8% 0.210 var(--s-h) / 0.10), oklch(0% 0 0 / .28)), 0 4px 10px light-dark(oklch(40.8% 0.210 var(--s-h) / 0.08), oklch(0% 0 0 / .28)), inset 0 1px 0 light-dark(oklch(100% 0 0 / 0.48), oklch(100% 0 0 / .05));
         --sh-lg: 0 4px 6px light-dark(oklch(40.8% 0.210 var(--s-h) / 0.10), oklch(0% 0 0 / .28)), 0 10px 24px light-dark(oklch(40.8% 0.210 var(--s-h) / 0.12), oklch(0% 0 0 / .36)), inset 0 1px 0 light-dark(oklch(100% 0 0 / 0.40), oklch(100% 0 0 / .04));
