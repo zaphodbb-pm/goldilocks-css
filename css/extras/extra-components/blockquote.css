@@ -14,8 +14,8 @@
         border-start-end-radius: var(--radius);
         border-end-end-radius: var(--radius);
         border-end-start-radius: 0;
-        box-shadow: var(--shadow-container);
-        background-color: var(--bg-container);
+        box-shadow: var(--shadow-component);
+        background-color: var(--bg-component);
     }
 
     .blockquote > blockquote {

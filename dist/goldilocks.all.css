@@ -4470,8 +4470,9 @@
   }
 
   .tabs.is-boxed:has( > details[name]) > details > summary {
+    background-clip: padding-box;
     border: 1px solid #0000;
-    border-block-end: 2px solid var(--bg-main);
+    border-block-end: 2px solid #0000;
     border-start-start-radius: var(--radius);
     border-start-end-radius: var(--radius);
     border-end-end-radius: 0;
@@ -4482,7 +4483,7 @@
     border-color: var(--border-main-darker);
     border-block-end-color: var(--bg-main);
     background-color: inherit;
-    margin-block-end: -1px;
+    margin-block-end: -2px;
   }
 
   .tabs:has( > details[name]):before {
@@ -5602,8 +5603,8 @@
     padding: var(--pad-vert) var(--pad-horz);
     break-inside: avoid;
     border-inline-start: .3rem solid var(--bq-border);
-    box-shadow: var(--shadow-container);
-    background-color: var(--bg-container);
+    box-shadow: var(--shadow-component);
+    background-color: var(--bg-component);
     border-start-start-radius: 0;
     border-start-end-radius: var(--radius);
     border-end-end-radius: var(--radius);
