@@ -75,6 +75,38 @@ nav: Navbar
                 </tr>
 
                 <tr>
+                    <td>Element colour options:</td>
+                    <td><code>.is-primary</code>, <code>.is-secondary</code>, <code>.is-complement</code>, <code>.is-link</code>,
+                        <code>.is-success</code>, <code>.is-warning</code>, <code>.is-danger</code>, <code>.is-white</code>,
+                        <code>.is-dark</code>, <code>.is-grey</code> set navbar colours.</td>
+                </tr>
+
+                <tr>
+                    <td>Light and dark element colours:</td>
+                    <td><code>.is-primary-light</code>, <code>.is-primary-dark</code>,
+                        <code>.is-secondary-light</code>, <code>.is-secondary-dark</code>,
+                        <code>.is-complement-light</code>, <code>.is-complement-dark</code>,
+                        <code>.is-link-light</code>, <code>.is-link-dark</code>,
+                        <code>.is-success-light</code>, <code>.is-success-dark</code>,
+                        <code>.is-warning-light</code>, <code>.is-warning-dark</code>,
+                        <code>.is-danger-light</code>, <code>.is-danger-dark</code> provide lighter and darker colours.</td>
+                </tr>
+
+                <tr>
+                    <td>Outlined element colours:</td>
+                    <td><code>.is-primary-outlined</code>, <code>.is-secondary-outlined</code>,
+                        <code>.is-complement-outlined</code>, <code>.is-success-outlined</code>,
+                        <code>.is-warning-outlined</code>, <code>.is-danger-outlined</code> provide outlined colours.</td>
+                </tr>
+
+                <tr>
+                    <td>Text colour options:</td>
+                    <td><code>.has-text-primary</code>, <code>.has-text-secondary</code>, <code>.has-text-complement</code>,
+                        <code>.has-text-link</code>, <code>.has-text-white</code>, <code>.has-text-black</code>,
+                        <code>.has-text-grey</code>, <code>.has-text-dark</code> set inherited text and icon colours.</td>
+                </tr>
+
+                <tr>
                     <td><code>.is-mobile</code></td>
                     <td>navbar modifier that maintains direct navbar children</td>
                 </tr>
@@ -111,6 +143,11 @@ nav: Navbar
                 </tr>
 
                 <tr>
+                    <td><code>.no-chevron</code></td>
+                    <td>Suppresses the chevron on a navbar dropdown trigger.</td>
+                </tr>
+
+                <tr>
                     <td><code>.main-slide-bar</code></td>
                     <td>defines parent slide out bar; default left entry</td>
                 </tr>
@@ -141,6 +178,11 @@ nav: Navbar
                 </tr>
 
                 <tr>
+                    <td><code>.is-active</code></td>
+                    <td>Marks the active link in the slide-out navigation.</td>
+                </tr>
+
+                <tr>
                     <td><code>.sidebar-block</code></td>
                     <td>child of <code>.sidebarMenuInner</code> that is an expandable link box for more links</td>
                 </tr>
@@ -148,6 +190,11 @@ nav: Navbar
                 <tr>
                     <td><code>.icon-nav-horz</code></td>
                     <td>adjusts nav icon + label for horizontal display</td>
+                </tr>
+
+                <tr>
+                    <td><code>.goto-top</code></td>
+                    <td>Adds an up-chevron indicator to a link back to the top of the page.</td>
                 </tr>
 
                 </tbody>
@@ -209,7 +256,7 @@ nav: Navbar
 
         <div class="navbar-right" role="region" aria-label="Secondary Action Buttons">
             <button class="button-primary"><strong>Sign up</strong></button>
-            <button class="button-grey">Log in</button>
+            <button class="button-default">Log in</button>
         </div>
     </div>
 
@@ -234,7 +281,7 @@ nav: Navbar
 
                 &lt;div class="navbar-right" role="region" aria-label="Secondary Action Buttons"&gt;
                     &lt;button class="button-primary"&gt;&lt;strong&gt;Sign up&lt;/strong&gt;&lt;/button&gt;
-                    &lt;button class="button-grey"&gt;Log in&lt;/button&gt;
+                    &lt;button class="button-default"&gt;Log in&lt;/button&gt;
                 &lt;/div&gt;
             &lt;/div&gt;
         </code></pre>
@@ -266,7 +313,7 @@ nav: Navbar
                     <li><a href="#common-navbar" title="About Example">About</a></li>
 
                     <li>
-                        <div class="dropdown indicator-white">
+                        <div class="dropdown has-text-white">
                             <div class="dropdown-trigger">
                                 <button class="button-primary" popovertarget="navbar-dropdown-menu2">
                                     <span>More</span>
@@ -291,7 +338,7 @@ nav: Navbar
         <div class="navbar-right">
             <div class="buttons">
                 <button class="button-complement "><strong>Sign up</strong></button>
-                <button class="button-grey ">Log in</button>
+                <button class="button-default ">Log in</button>
             </div>
         </div>
     </div>
@@ -318,7 +365,7 @@ nav: Navbar
                             &lt;li&gt;&lt;a href="#common-navbar" title="About Example"&gt;About&lt;/a&gt;&lt;/li&gt;
 
                             &lt;li&gt;
-                                &lt;div class="dropdown indicator-white"&gt;
+                                &lt;div class="dropdown has-text-white"&gt;
                                     &lt;div class="dropdown-trigger"&gt;
                                         &lt;button class="button-primary" popovertarget="navbar-dropdown-menu2"&gt;
                                             &lt;span&gt;More&lt;/span&gt;
@@ -342,8 +389,8 @@ nav: Navbar
 
                 &lt;div class="navbar-right"&gt;
                     &lt;div class="buttons"&gt;
-                        &lt;button class="button-warning "&gt;&lt;strong&gt;Sign up&lt;/strong&gt;&lt;/button&gt;
-                        &lt;button class="button-grey "&gt;Log in&lt;/button&gt;
+                        &lt;button class="button-complement "&gt;&lt;strong&gt;Sign up&lt;/strong&gt;&lt;/button&gt;
+                        &lt;button class="button-default "&gt;Log in&lt;/button&gt;
                     &lt;/div&gt;
                 &lt;/div&gt;
             &lt;/div&gt;
@@ -631,7 +678,7 @@ nav: Navbar
     <div class="navbar is-primary has-sidebar" role="region" aria-label="Main Navbar" style="max-height: 35vh">
         <div class="navbar-left">
             <div class="main-slide-bar">
-                <input type="checkbox" class="openSidebarMenu" id="openSidebarMenu-example">
+                <input type="checkbox" id="openSidebarMenu-example">
 
                 <label for="openSidebarMenu-example" class="sidebarIconToggle">
                     <span></span>
@@ -707,7 +754,7 @@ nav: Navbar
                             <span>About</span>
                         </a>
                     <li>
-                        <div class="dropdown indicator-white">
+                        <div class="dropdown has-text-white">
                             <div class="dropdown-trigger">
                                 <button class="button-primary icon-nav" popovertarget="navbar-dropdown-menu3">
                                     <span class="icon-bg-link"></span>
@@ -742,7 +789,7 @@ nav: Navbar
             &lt;div class="navbar is-primary has-sidebar" role="region" aria-label="Main Navigation" style="max-height: 35vh"&gt;
                 &lt;div class="navbar-left"&gt;
                     &lt;div class="main-slide-bar"&gt;
-                        &lt;input type="checkbox" class="openSidebarMenu" id="openSidebarMenu-example"&gt;
+                        &lt;input type="checkbox" id="openSidebarMenu-example"&gt;
 
                         &lt;label for="openSidebarMenu-example" class="sidebarIconToggle"&gt;
                             &lt;span&gt;&lt;/span&gt;
@@ -818,7 +865,7 @@ nav: Navbar
                                     &lt;span&gt;About&lt;/span&gt;
                                 &lt;/a&gt;
                             &lt;li&gt;
-                                &lt;div class="dropdown indicator-white"&gt;
+                                &lt;div class="dropdown has-text-white"&gt;
                                     &lt;div class="dropdown-trigger"&gt;
                                         &lt;button class="button-primary icon-nav" popovertarget="navbar-dropdown-menu3"&gt;
                                             &lt;span class="icon-bg-link"&gt;&lt;/span&gt;
@@ -876,7 +923,7 @@ nav: Navbar
                             <span>About</span>
                         </a>
                     <li>
-                        <div class="dropdown indicator-white">
+                        <div class="dropdown has-text-white">
                             <div class="dropdown-trigger">
                                 <button class="button-primary icon-nav" popovertarget="navbar-dropdown-menu4">
                                     <span class="icon-bg-link"></span>
@@ -905,7 +952,7 @@ nav: Navbar
             </figure>
 
             <div class="main-slide-bar show-always is-right">
-                <input type="checkbox" class="openSidebarMenu" id="openSidebarMenuRight">
+                <input type="checkbox" id="openSidebarMenuRight">
 
                 <label class="sidebarIconToggle" for="openSidebarMenuRight">
                     <span></span>
@@ -990,7 +1037,7 @@ nav: Navbar
                                     &lt;span&gt;About&lt;/span&gt;
                                 &lt;/a&gt;
                             &lt;li&gt;
-                                &lt;div class="dropdown indicator-white"&gt;
+                                &lt;div class="dropdown has-text-white"&gt;
                                     &lt;div class="dropdown-trigger"&gt;
                                         &lt;button class="button-primary icon-nav" popovertarget="navbar-dropdown-menu4"&gt;
                                             &lt;span class="icon-bg-link"&gt;&lt;/span&gt;
@@ -1019,7 +1066,7 @@ nav: Navbar
                     &lt;/figure&gt;
 
                     &lt;div class="main-slide-bar show-always is-right"&gt;
-                        &lt;input type="checkbox" class="openSidebarMenu" id="openSidebarMenuRight"&gt;
+                        &lt;input type="checkbox" id="openSidebarMenuRight"&gt;
 
                         &lt;label class="sidebarIconToggle" for="openSidebarMenuRight"&gt;
                             &lt;span&gt;&lt;/span&gt;
