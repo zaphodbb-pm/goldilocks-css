@@ -30,6 +30,10 @@
         justify-content: space-between;
     }
 
+    .level-row {
+        flex-direction: row;
+    }
+
     .level-centered {
         justify-content: center;
     }
@@ -90,10 +94,10 @@
 
 
     @container level (max-width: 576px) {
-        .level:not(.is-mobile),
-        .level:not(.is-mobile) .level-left,
-        .level:not(.is-mobile) .level-right,
-        .level:not(.is-mobile) .level-centered,
+        .level:not(.is-mobile, .level-row),
+        .level:not(.is-mobile, .level-row) .level-left,
+        .level:not(.is-mobile, .level-row) .level-right,
+        .level:not(.is-mobile, .level-row) .level-centered,
         .level-start:not(.is-mobile),
         .level-centered:not(.is-mobile),
         .level-end:not(.is-mobile) {
@@ -105,10 +109,10 @@
             padding-inline-start: var(--gap-col);
         }
 
-        .level:not(.is-mobile) > *,
-        .level:not(.is-mobile) .level-left > *,
-        .level:not(.is-mobile) .level-right > *,
-        .level:not(.is-mobile) .level-centered > *,
+        .level:not(.is-mobile, .level-row) > *,
+        .level:not(.is-mobile, .level-row) .level-left > *,
+        .level:not(.is-mobile, .level-row) .level-right > *,
+        .level:not(.is-mobile, .level-row) .level-centered > *,
         .level-start:not(.is-mobile) > *,
         .level-centered:not(.is-mobile) > *,
         .level-end:not(.is-mobile) > * {
@@ -118,10 +122,10 @@
             margin: 0;
         }
 
-        .level:not(.is-mobile) .icon-nav,
-        .level:not(.is-mobile) .level-left .icon-nav,
-        .level:not(.is-mobile) .level-right .icon-nav,
-        .level:not(.is-mobile) .level-centered .icon-nav,
+        .level:not(.is-mobile, .level-row) .icon-nav,
+        .level:not(.is-mobile, .level-row) .level-left .icon-nav,
+        .level:not(.is-mobile, .level-row) .level-right .icon-nav,
+        .level:not(.is-mobile, .level-row) .level-centered .icon-nav,
         .level-start:not(.is-mobile) .icon-nav,
         .level-centered:not(.is-mobile) .icon-nav,
         .level-end:not(.is-mobile) .icon-nav {

@@ -245,7 +245,7 @@
     --size-1: calc(var(--size-2) * var(--size-factor));
     --gutter: calc(3 * var(--base-rem));
     --grid-min-px-width: 100px;
-    --grid-min-width: calc(5 * var(--base-font-size));
+    --grid-min-width: calc(5 * var(--base-rem));
     --space-element: var(--base-rem);
     --space-block: calc(2 * var(--base-rem));
     --space-collection: calc(4 * var(--base-rem));
@@ -623,6 +623,10 @@
     justify-content: space-between;
   }
 
+  .level-row {
+    flex-direction: row;
+  }
+
   .level-centered {
     justify-content: center;
   }
@@ -662,7 +666,7 @@
   }
 
   @container level (width <= 576px) {
-    .level:not(.is-mobile), .level:not(.is-mobile) .level-left, .level:not(.is-mobile) .level-right, .level:not(.is-mobile) .level-centered, .level-start:not(.is-mobile), .level-centered:not(.is-mobile), .level-end:not(.is-mobile) {
+    .level:not(.is-mobile, .level-row), .level:not(.is-mobile, .level-row) .level-left, .level:not(.is-mobile, .level-row) .level-right, .level:not(.is-mobile, .level-row) .level-centered, .level-start:not(.is-mobile), .level-centered:not(.is-mobile), .level-end:not(.is-mobile) {
       column-gap: var(--gap-col);
       row-gap: var(--gap-row);
       flex-direction: column;
@@ -671,14 +675,14 @@
       display: flex;
     }
 
-    .level:not(.is-mobile) > *, .level:not(.is-mobile) .level-left > *, .level:not(.is-mobile) .level-right > *, .level:not(.is-mobile) .level-centered > *, .level-start:not(.is-mobile) > *, .level-centered:not(.is-mobile) > *, .level-end:not(.is-mobile) > * {
+    .level:not(.is-mobile, .level-row) > *, .level:not(.is-mobile, .level-row) .level-left > *, .level:not(.is-mobile, .level-row) .level-right > *, .level:not(.is-mobile, .level-row) .level-centered > *, .level-start:not(.is-mobile) > *, .level-centered:not(.is-mobile) > *, .level-end:not(.is-mobile) > * {
       gap: var(--gap-col);
       flex-direction: row;
       margin: 0;
       display: flex;
     }
 
-    .level:not(.is-mobile) .icon-nav, .level:not(.is-mobile) .level-left .icon-nav, .level:not(.is-mobile) .level-right .icon-nav, .level:not(.is-mobile) .level-centered .icon-nav, .level-start:not(.is-mobile) .icon-nav, .level-centered:not(.is-mobile) .icon-nav, .level-end:not(.is-mobile) .icon-nav {
+    .level:not(.is-mobile, .level-row) .icon-nav, .level:not(.is-mobile, .level-row) .level-left .icon-nav, .level:not(.is-mobile, .level-row) .level-right .icon-nav, .level:not(.is-mobile, .level-row) .level-centered .icon-nav, .level-start:not(.is-mobile) .icon-nav, .level-centered:not(.is-mobile) .icon-nav, .level-end:not(.is-mobile) .icon-nav {
       padding-inline-end: var(--pad-horz);
     }
 
