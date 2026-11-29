@@ -6769,7 +6769,7 @@
   }
 
   .magazine.is-narrow {
-    column-width: calc(var(--magazine-width) / 1.33);
+    column-width: calc(var(--magazine-width) * .67);
   }
 
   .magazine .page-wide {
