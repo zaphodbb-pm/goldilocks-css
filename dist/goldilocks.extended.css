@@ -380,20 +380,21 @@
 
   .dropdown-menu[popover] {
     opacity: 0;
+    transform-origin: 0 0;
     border: none;
     transition: opacity .2s, transform .2s, display .2s, overlay .2s;
-    transform: scaleX(0);
+    transform: scale(0);
   }
 
   .dropdown-menu[popover]:popover-open {
     opacity: 1;
-    transform: scaleX(1);
+    transform: scale(1);
   }
 
   @starting-style {
     .dropdown-menu[popover]:popover-open {
       opacity: 0;
-      transform: scaleX(0);
+      transform: scale(0);
     }
   }
 
@@ -466,14 +467,17 @@
 
     .dropdown.is-right .dropdown-menu[popover] {
       position-area: block-end span-inline-start;
+      transform-origin: 100% 0;
     }
 
     .dropdown.is-up .dropdown-menu[popover] {
       position-area: block-start span-inline-end;
+      transform-origin: 0 100%;
     }
 
     .dropdown.is-up.is-right .dropdown-menu[popover] {
       position-area: block-start span-inline-start;
+      transform-origin: 100% 100%;
     }
   }
 
