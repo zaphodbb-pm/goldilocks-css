@@ -912,10 +912,10 @@
   }
 
   button.fab > [class*="icon-bg-"], button.fab-primary > [class*="icon-bg-"], button.fab-secondary > [class*="icon-bg-"], button.fab-complement > [class*="icon-bg-"] {
-    background-color: currentColor;
-    width: 67%;
-    height: 67%;
-    margin: 0;
+    background-color: currentColor !important;
+    width: 67% !important;
+    height: 67% !important;
+    margin: 0 !important;
   }
 
   .fab.is-top-left, .fab-primary.is-top-left, .fab-secondary.is-top-left, .fab-complement.is-top-left {
