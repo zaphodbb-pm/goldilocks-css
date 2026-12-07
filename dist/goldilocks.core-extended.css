@@ -5389,13 +5389,17 @@
   }
 
   .notification > p {
+    min-width: 0;
     margin: 0;
     padding: 0;
   }
 
   .notification span[class*="icon-bg-"] {
-    flex-basis: 2.5em;
+    flex: 0 0 1.5em;
+    width: 1.5em;
+    min-width: 1.5em;
     height: 1.5em;
+    min-height: 1.5em;
     margin: 0;
     padding: 0;
   }

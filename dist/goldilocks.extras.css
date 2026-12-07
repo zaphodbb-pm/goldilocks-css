@@ -1216,8 +1216,11 @@
   }
 
   .message span[class*="icon-bg-"] {
-    flex-basis: 2.5em;
+    flex: 0 0 2.5em;
+    width: 2.5em;
+    min-width: 2.5em;
     height: 1.5em;
+    min-height: 1.5em;
     margin: 0;
     padding: 0;
   }
