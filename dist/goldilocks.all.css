@@ -5379,7 +5379,7 @@
     border-radius: var(--radius);
     pointer-events: none;
     flex: auto;
-    justify-content: space-between;
+    justify-content: flex-start;
     align-items: center;
     gap: 1em;
     padding-block: 1.25rem;
